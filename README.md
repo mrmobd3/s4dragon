@@ -25,3 +25,17 @@ Most private servers stop at "it logs in". This one is being built towards 99% o
 
 **Next**: the event machine contents, the rest of the mission rotation, and the arcade.
 
+## Screenshots
+
+| | |
+|---|---|
+| ![Channels](images/channels.jpg) | ![Random shop, costumes](images/randomshop-costumes.jpg) |
+| Eleven channels with retail names and level ranges | Costumes: five machines with their real contents |
+| ![Random shop, weapons](images/randomshop-weapons.jpg) | ![Item shop](images/shop-items.jpg) |
+| Weapons: four machines, each rolling only its own pool | The item shop: boosters and consumables |
+| ![Lobby](images/lobby-announcement.jpg) | ![Club ranking](images/club-ranking.jpg) |
+| The lobby announcement line | Club ranking |
+| ![Item detail](images/item-set.jpg) | ![Inventory](images/inventory.jpg) |
+| Item detail, with the full set preview | Inventory |
+| ![In game](images/ingame.jpg) | |
+| In game | |
