@@ -1,7 +1,7 @@
-# s4dragon
-S4 League Server 100%
-# S4 League: a private server rebuilt to feel like the original
+# S4 League Server 100%
 ---S4 Dragon Server---
+# S4 League: a private server rebuilt to feel like the original
+
 
 Most private servers stop at "it logs in". This one is being built towards 99% of retail, feature by feature, on the season 10 client.
 
